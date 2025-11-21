@@ -1,0 +1,38 @@
+
+.Chat{
+    display: flex;
+    flex-direction: column;
+    height: 582px;
+    background-color: #161717;
+    border: 1px solid white;
+    
+}
+.Name-user-selected{
+    display: flex;
+    background-color: #11432F;
+    margin-bottom: 15px;
+}
+.title-chatDetail{
+    color: #D9FDD3;
+    display: flex;
+    background-color: #11432F;
+    margin: 0px 0px 0px 0px;
+    padding: 10px;
+    justify-content: center;
+    height: 25px;
+}
+
+.Mensages{
+    height: 410px;
+    background-color: aqua;
+}
+
+@media (max-width:900px){
+    .Chat{
+        width: 400px;
+    }
+}
+
+.new-message{
+    background-color: red;
+}

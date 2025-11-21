@@ -1,0 +1,38 @@
+.box-message{
+    background-color: #161717;
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 44px;
+    margin: 5px 5px 20px 5px;
+}
+
+#message{
+    background-color: #D9FDD3;
+    height: 27px;
+    width: 800px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: "roboto", sans-serif;
+    padding: 10px 0px 0px 10px;
+    margin: 5px;
+    flex-basis: 100px;
+    flex-grow: 1;
+}
+
+.send-message{
+    width: 100px;
+    height: 41px;
+    margin: 5px 10px 5px 0px;
+    background-color: #11432F;
+    color: white;
+    font-size: 14px;
+    border-radius: 10px;
+}
+
+@media (max-width:900px){
+    #message{
+        width: 250px;
+    }
+}

@@ -1,0 +1,25 @@
+body{
+    font-family: "roboto", sans-serif;
+    background-color: #161717;
+    height: auto;
+}
+
+.Page_first{
+    font-family: "roboto", sans-serif;
+    background-color: #161717;
+}
+
+.Title{
+    color: white;
+    background-color: #20BD61;
+    display: flex;
+    justify-content: center;
+}
+h2,h3,p{
+    color: #D9FDD3;
+    display: flex;
+    justify-content: center;
+}
+
+
+

@@ -1,0 +1,104 @@
+.box-messages{
+    background-color: #161717;
+    display: flex;
+    flex-wrap: nowrap;
+    height: auto;
+    flex-direction: column;
+    flex-basis: 100px;
+    flex-grow: 1;
+
+}
+@media (max-width:900px){
+    .box-messages{
+        width: 400px;
+    }
+}
+.messagess{
+    height: 50px;
+    display: flex;
+    background-color: #11432F;
+    border-radius: 25px;
+    border: 2px solid black;
+    align-items: flex-end;
+    width: fit-content;
+    flex-direction: row;
+    align-items:flex-end;
+    margin: 5px;
+}
+.message-content{
+    display: flex;
+    padding: 8px;
+    margin: 8px 0px 8px 8px;
+    background-color: #11432F;
+}
+.viewed{
+    display: flex;
+    color:#d9fdd364;
+    padding: 5px;
+    background-color: #11432F;
+    font-size: 12px;
+    margin: 0px 14px 0px 0px;
+}
+.text-default{
+    display: flex;
+    margin:10px;
+    padding: 20px;
+    font-size: 20px;
+    color:#d9fdd364;
+    justify-content: center;
+
+}
+
+.message-author{
+    display: flex;
+    padding: 8px;
+    margin: 8px 0px 8px 8px;
+    background-color: #11432F;
+}
+
+.messages-yo{
+    background-color: red;
+}
+
+.el{
+ display: block;
+}
+.yo{
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: flex-start;
+
+    flex-direction: column;
+
+}
+.messagess-yo{
+    display: flex;
+    background-color: red;
+    align-items: flex-end;
+    justify-content: flex-end;
+    height: 50px;
+    width: fit-content;
+    background-color: #11432F;
+    border-radius: 25px;
+    border: 2px solid black;
+    /*
+
+     */
+
+}
+.message-content-yo{
+    display: flex;
+    padding: 8px;
+    margin: 8px 0px 8px 8px;
+    background-color: #11432F;
+    width: fit-content;
+}
+.message-author-yo{
+    display: flex;
+    padding: 8px;
+    margin: 8px 0px 8px 8px;
+    background-color: #11432F;
+    width: fit-content;
+
+}

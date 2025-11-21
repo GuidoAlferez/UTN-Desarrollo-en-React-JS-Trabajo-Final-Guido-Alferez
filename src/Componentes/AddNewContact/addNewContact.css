@@ -1,0 +1,27 @@
+.box_new_contact{
+    display: flex;
+    margin:0px;
+    padding: 10px 10px 0px 5px;
+    height: 40px;
+}
+.new-contacto{
+    font-size: 20px;
+    display: flex;
+    color: #D9FDD3;
+    padding:10px 0pa 20px 0px;
+}
+
+.input-new-user{
+    margin:10px 0pa 20px 0px;
+    width: 350px;
+    background-color: #D9FDD3;
+}
+
+.button-new-contact{
+    border-radius: 0px 10px 10px 0px;
+    background-color: #11432F;
+    color: #D9FDD3;
+    width: 70px;
+
+
+}

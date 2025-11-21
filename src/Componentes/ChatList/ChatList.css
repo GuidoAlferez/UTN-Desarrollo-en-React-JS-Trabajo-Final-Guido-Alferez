@@ -1,0 +1,104 @@
+
+.two-components{
+    background-color: #161717;
+    display: flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    height:fit-content;;
+}
+
+.addNewContact{
+    display:flex;
+}
+.ChatList{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    background-color: #161717;
+    height: 542px;
+    width: 310px;
+    padding: 20px;
+    gap: 10px;
+    flex-basis: 100px;
+    flex-grow: 1;
+    border: 1px solid white;
+    justify-content: space-between;
+}
+
+.Image{
+    margin: 1px;
+    height: 50px ;
+    width: 50px;
+    border-radius: 30px;
+    border: 3px solid #21C063;
+}
+.Contacts{
+    background-color: #11432F;
+    border-radius: 25px;
+    border: 2px solid #161717;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    text-decoration: none;
+    height: auto;
+    padding: 10px;
+    margin: 0px 0px 8px 0px;
+
+}
+
+.Contacts:hover{
+    transform: scale(1.06);
+}
+.Contacts-2{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+.Name-contacts,.conection{
+    display: flex;
+    justify-content: flex-start;
+    margin:5px;
+}
+
+.conection{
+    font-size: 13px;
+    color: #D9FDD3;
+}
+.conection_ok{
+    font-size: 13px;
+    color: #20BD61;
+    margin:5px
+}
+.ChatDetail{
+    background-color: #161717;
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    height: fit-content;;
+    width: auto;
+    flex-basis: 100px;
+    flex-grow: 1;
+
+
+}
+
+@media (max-width:900px){
+    .ChatDetail{
+        width: 400px;
+    }
+}
+
+.chat-no-selected{
+    margin: 10px;
+    font-size: 30px;
+    color:#D9FDD3;
+    display: flex;
+    justify-content: center;
+}
+
+.new-message-user{
+    background-color: aqua;
+    color: red;
+}
